@@ -12,5 +12,5 @@ gem 'rubocop-performance', '~> 1.26'
 gem 'rubocop-rspec', '~> 3.8'
 gem 'simplecov', '~> 1.2.0', require: false
 gem 'simplecov_json_formatter', '~> 0.1.4', require: false
-gem 'webmock', '~> 4.0'
+gem 'webmock', '~> 5.1'
 gem 'webrick', '~> 1.9'
